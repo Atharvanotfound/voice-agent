@@ -1,0 +1,10 @@
+node_modules/ 
+.env 
+adaptive-voice-hub-main.zip 
+test*.js 
+test_audio.mp3 
+adaptive-voice-hub-main.zip 
+test*.js 
+testhindi.js 
+testwhisper.js 
+test_audio.mp3 
